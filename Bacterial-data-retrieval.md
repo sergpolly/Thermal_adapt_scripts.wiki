@@ -1,0 +1,1 @@
+Bacterial data is retrieved from NCBI FTP-resource:[ `ftp://ftp.ncbi.nih.gov/refseq/release/bacteria/`]( ftp://ftp.ncbi.nih.gov/refseq/release/bacteria/)
