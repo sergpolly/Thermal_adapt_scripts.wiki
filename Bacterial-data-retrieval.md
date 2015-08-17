@@ -1,1 +1,3 @@
 Bacterial data is retrieved from NCBI FTP-resource:[ `ftp://ftp.ncbi.nih.gov/refseq/release/bacteria/`]( ftp://ftp.ncbi.nih.gov/refseq/release/bacteria/)
+
+Extensive description of the RefSeq database and the purpose of its existence can be found [here](http://www.ncbi.nlm.nih.gov/refseq/) or [here](http://www.ncbi.nlm.nih.gov/books/NBK21091/). The second link is book that describes the ways one can access FTP along with the available options. We used the release option to download the full collection of annotated bacterial genomes in a flat multi-file format, that can be further indexed using BioPython.
