@@ -12,4 +12,4 @@ All further processing relies on just 2 types of files: `genomic.gbff` and `geno
 
 3. Our next step is data indexing using the script `perform_indexing.py` in each folder. Copy a single copy of the `perform_indexing.py` script both in `genbank` and `nucfasta` folders. Execute command `python perform_indexing.py genbank.inventory genbank.idx genbank` while in the folder with `genomic.gbff` files, and `python perform_indexing.py nucfasta.inventory nucfasta.idx fasta` while in the one with `genomic.fna`. Do not forget wrapping all of these commands with the `nohup ... &`, as indexing ~100Gb of genomic data takes a lot of time.
 
-4. Tomorrow i'll describe the way I inventoried all available bacterial organisms, and pulled BioProject data to get their environmental temperatures and stuff ...
+4. **Tomorrow i'll describe the way I inventoried all available bacterial organisms, and pulled BioProject data to get their environmental temperatures and stuff ...**
