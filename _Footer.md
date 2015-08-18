@@ -1,0 +1,1 @@
+Tips on using wget are [here](http://www.cyberciti.biz/faq/wget-recursive-download-command/), and [here](http://superuser.com/questions/522867/wget-for-ftp-using-a-password-containing). NCBI username and password example is [here](http://www.ncbi.nlm.nih.gov/Sequin/download/seq_ftp_download.html).
