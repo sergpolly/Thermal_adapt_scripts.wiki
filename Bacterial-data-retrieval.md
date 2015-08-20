@@ -20,4 +20,4 @@ All further processing relies on just 2 types of files: `genomic.gbff` and `geno
 
 
 
-7. make sure `env_catalog_bacter.dat` BioProject column is int and so is the `genbank.inventory.description` BioProject column as well. After that `env_catalog_bacter.dat` BioProject can be turned into index and then using recipes from [here](http://pandas.pydata.org/pandas-docs/stable/merging.html), one can join description with the environmental info: `result = description.join(environment, on='BioProject', lsuffix='_des', rsuffix='_env')`
+7. make sure `env_catalog_bacter.dat` BioProject column is int and so is the `genbank.inventory.description` BioProject column as well. After that `env_catalog_bacter.dat` BioProject can be turned into index and then using recipes from [here](http://pandas.pydata.org/pandas-docs/stable/merging.html), one can join description with the environmental info: `result = description.join(environment, on='BioProject', lsuffix='_des', rsuffix='_env')`. After that one can review the info and select only interesting items, such as having complete genomes, lots of features etc.
