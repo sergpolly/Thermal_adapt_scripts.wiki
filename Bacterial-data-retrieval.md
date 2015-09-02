@@ -33,22 +33,13 @@ All further processing relies on just 2 types of files: `genomic.gbff` and `geno
 
 12. **Ribosomal protein identification**
 
-30S ribosomal subunit protein S9
-
-ribosomal-protein-alanine acetyltransferase
-
-Ribosomal protein L33
-
-ribosomal subunit interface protein
-
-Ribosomal protein S10
-
-ribosomal 5S rRNA E-loop binding protein Ctc/L25/TL5
-
-ribosomal-protein-alanine acetyltransferase
-
-16S ribosomal RNA methyltransferase KsgA/Dim1 family protein
-
-30S ribosomal proteinS16
-
-Acetyltransferases  including N-acetylases of ribosomal proteins
+* 30S ribosomal subunit protein S9
+* ribosomal-protein-alanine acetyltransferase
+* Ribosomal protein L33
+* ribosomal subunit interface protein
+* Ribosomal protein S10
+* ribosomal 5S rRNA E-loop binding protein Ctc/L25/TL5
+* ribosomal-protein-alanine acetyltransferase
+* 16S ribosomal RNA methyltransferase KsgA/Dim1 family protein
+* 30S ribosomal proteinS16
+* Acetyltransferases  including N-acetylases of ribosomal proteins
