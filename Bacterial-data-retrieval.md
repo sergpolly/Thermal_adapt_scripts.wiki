@@ -30,3 +30,15 @@ All further processing relies on just 2 types of files: `genomic.gbff` and `geno
 10. **Simple proteome analysis** `proteome_all_analysis.py` is the first script among the actual analysis scripts. It is the most simplistic one, using the parallel approach presented in `parallel_attempts_src`. This scripts extract genome wide GC content, total proteome length (sum of all protein lengths), and proteome averaged amino acid usage (each protein weighted equally). Results are stored in the `proteome_all.dat` csv file.
 
 11. **Complete CDS extraction** Before we head on to processing and analyzing CAI-related things, we are carefully extracting CDSes from the `"condensed.raw.gb"` genbank file. `extract_complete_CDS.py` script does the job, using the experience gained in the experimentation with `multiprocessing` (stored in `parallel_attempts_src`). Launch the script with the single argument `processes`, that is just the number of processes to launch (generally should not exceed the number of available CPU cores, also SQLite failures happens from time to time, due to concurrent database access most likely). The script outputs all the information to the `"complete_CDS.dat"` file of csv format (perfect for pandas processing).
+
+12. **Ribosomal protein identification**
+30S ribosomal subunit protein S9
+ribosomal-protein-alanine acetyltransferase
+Ribosomal protein L33
+ribosomal subunit interface protein
+Ribosomal protein S10
+ribosomal 5S rRNA E-loop binding protein Ctc/L25/TL5
+ribosomal-protein-alanine acetyltransferase
+16S ribosomal RNA methyltransferase KsgA/Dim1 family protein
+30S ribosomal proteinS16
+Acetyltransferases  including N-acetylases of ribosomal proteins
