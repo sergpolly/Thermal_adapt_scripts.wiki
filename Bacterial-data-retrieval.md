@@ -35,3 +35,5 @@ All further processing relies on just 2 types of files: `genomic.gbff` and `geno
 
     ribo = re.compile("ribosomal.+protein",re.I)
     ribo_check = lambda line: bool(ribo.search(line)) if not('transferase' in line) else False
+
+
