@@ -31,15 +31,7 @@ All further processing relies on just 2 types of files: `genomic.gbff` and `geno
 
 11. **Complete CDS extraction** Before we head on to processing and analyzing CAI-related things, we are carefully extracting CDSes from the `"condensed.raw.gb"` genbank file. `extract_complete_CDS.py` script does the job, using the experience gained in the experimentation with `multiprocessing` (stored in `parallel_attempts_src`). Launch the script with the single argument `processes`, that is just the number of processes to launch (generally should not exceed the number of available CPU cores, also SQLite failures happens from time to time, due to concurrent database access most likely). The script outputs all the information to the `"complete_CDS.dat"` file of csv format (perfect for pandas processing).
 
-12. **Ribosomal protein identification**
+12. **CAI extraction and analysis** Script `extract_analyse_CAI.py` performs CAI extraction and initial analysis on the organismal level. It uses `complete_CDS.dat` file with extracted proteins and cDNAs, it calculates codon usage bias using cDNA of ribosomal proteins and then calculates CAI for all cDNAs. `cairi.py` module is used to perform all of the CAI-related operations. We use simple "regex" pattern matching to extract ribosomal proteins:
 
-* 30S ribosomal subunit protein S9
-* ribosomal-protein-alanine acetyltransferase
-* Ribosomal protein L33
-* ribosomal subunit interface protein
-* Ribosomal protein S10
-* ribosomal 5S rRNA E-loop binding protein Ctc/L25/TL5
-* ribosomal-protein-alanine acetyltransferase
-* 16S ribosomal RNA methyltransferase KsgA/Dim1 family protein
-* 30S ribosomal proteinS16
-* Acetyltransferases  including N-acetylases of ribosomal proteins
+    ribo = re.compile("ribosomal.+protein",re.I)
+    ribo_check = lambda line: bool(ribo.search(line)) if not('transferase' in line) else False
