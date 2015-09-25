@@ -7,4 +7,4 @@ However, archaeas are significantly less represented in the NCBI, forcing us to 
 
 Bacterial data retrieval & processing is described in details [here](https://github.com/sergpolly/Thermal_adapt_scripts/wiki/Bacterial-data-retrieval)
 
-Archaeal data retrieval & processing is described [here](https://github.com/sergpolly/Thermal_adapt_scripts/wiki/Archaea)
+Archaeal data retrieval & processing is described [here](https://github.com/sergpolly/Thermal_adapt_scripts/wiki/Archea)
