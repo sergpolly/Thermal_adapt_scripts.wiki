@@ -5,4 +5,6 @@ Scripts are slightly different for Bacterial and Archaeal domains, as we collect
 There are lots of fully sequenced and annotated bacterial species, allowing for fully automated processing of the NCBI databases.
 However, archaeas are significantly less represented in the NCBI, forcing us to use more manual data searching, specifically concerning environmental temperatures retrieval.
 
-Bacterial data retrieval is described in details [here](https://github.com/sergpolly/Thermal_adapt_scripts/wiki/Bacterial-data-retrieval)
+Bacterial data retrieval & processing is described in details [here](https://github.com/sergpolly/Thermal_adapt_scripts/wiki/Bacterial-data-retrieval)
+
+Archaeal data retrieval & processing is described [here](https://github.com/sergpolly/Thermal_adapt_scripts/wiki/Archaea)
