@@ -9,12 +9,11 @@ NCBI ftp can be entered `ftp anonymous@ftp.ncbi.nih.gov`, then traversed using `
 
 5.  Once genomic data is unpacked, we are trying to asses quality of the genomes, filtering short assemblies or ones that lack annotation. As archaea data are much more scarce, we are trying to keep as much genomic data as possible. So, instead of keeping just complete genomes (as in the case with Bacteria), we are keeping all annotated contigs with more than 600 annotated CDSs. 600 CDSs is ultimately the only criteria that is applied to the assemblies described in `assembly_opt.dat` file. If a piece of genomic data (SeqRecord speaking BioPython language) is identified as plasmid, it is entirely excluded from the analysis (both CDS and genome length counting). It is important technical note here, that the majority of the archaeal assemblies are sets of SeqRecords, rather than one big SeqRecord per each assembly/organism as in the case of Bacteria. Script `genbank_compliance_check.py` does all the work and it generates a summary file `summary_organisms_interest.dat` that lists only relevant (of interest) assembly accession indices (~223 as of October 2015).
 
+6. Proteome level analysis is scripted: `proteome_arch_analysis.py`. It utilizes multiprocessing for speed and outputs a summary file: `proteome_arch.dat`, which includes assembly accession as a unique identifier, GC content, amino acids usage fractions and proteome length. This file is to be merged with the organism summary file `summary_organisms_interest.dat` and ultimately the phylogeny file that contains organism classification information, that is needed to exclude extreme halophiles from the analysis.
 
 TODO:
 
-6. given the formulated summary of interesting organisms/assemblies we can go ahead and perform simple proteome-level analysis.
-
 7.  Out ultimate goal is to get to something like `complete_CDS.dat` as in bacterial case, so that we can unify and streamline at least out analysis pipelines ...
 
-
+8. Phylogeny extractor is needed for the interesting organisms, using assembly accession as a unique identifier. Check if we can extract this info from GenBanks or should we use NCBI Taxonomy database, as we do have ~2 taxonids per organism for sure!
 
