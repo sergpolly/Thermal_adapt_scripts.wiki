@@ -11,9 +11,10 @@ NCBI ftp can be entered `ftp anonymous@ftp.ncbi.nih.gov`, then traversed using `
 
 6. Proteome level analysis is scripted: `proteome_arch_analysis.py`. It utilizes multiprocessing for speed and outputs a summary file: `proteome_arch.dat`, which includes assembly accession as a unique identifier, GC content, amino acids usage fractions and proteome length. This file is to be merged with the organism summary file `summary_organisms_interest.dat` and ultimately the phylogeny file that contains organism classification information, that is needed to exclude extreme halophiles from the analysis.
 
+7.  `extract_complete_CDS.py` is the script extracting CDSs from the genbank files of interesting organisms described in `summary_organisms_interest.dat`. The script is similar with the bacterial counterpart `extract_complete_CDS.py`, both relying on `cairn.py` module to perform the CDS extraction.  The only difference with the bacterial counterpart is that there are sometimes more than one SeqRecord per assembly (which uniquely identifies organisms in the case of archaea). We used `assembly_accession` as unique identified that glues several unique, but related `GenomicID`. This would be very important for the upstream analysis. It seems however that merely replacing `GenomicID` with the `assembly_accession` should do the job. Results of the script are written to `complete_arch_CDS.dat`. 
+
 TODO:
 
-7.  Out ultimate goal is to get to something like `complete_CDS.dat` as in bacterial case, so that we can unify and streamline at least out analysis pipelines ...
+9. Replicate bacterial downstream analysis with the only difference that it is `assembly_accession` is the unique identifier in the archaea case, rather than the `GenomicID`...
 
 8. Phylogeny extractor is needed for the interesting organisms, using assembly accession as a unique identifier. Check if we can extract this info from GenBanks or should we use NCBI Taxonomy database, as we do have ~2 taxonids per organism for sure!
-
