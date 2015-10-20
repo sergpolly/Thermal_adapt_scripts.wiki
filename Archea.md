@@ -13,6 +13,9 @@ NCBI ftp can be entered `ftp anonymous@ftp.ncbi.nih.gov`, then traversed using `
 
 7.  `extract_complete_CDS.py` is the script extracting CDSs from the genbank files of interesting organisms described in `summary_organisms_interest.dat`. The script is similar with the bacterial counterpart `extract_complete_CDS.py`, both relying on `cairn.py` module to perform the CDS extraction.  The only difference with the bacterial counterpart is that there are sometimes more than one SeqRecord per assembly (which uniquely identifies organisms in the case of archaea). We used `assembly_accession` as unique identified that glues several unique, but related `GenomicID`. This would be very important for the upstream analysis. It seems however that merely replacing `GenomicID` with the `assembly_accession` should do the job. Results of the script are written to `complete_arch_CDS.dat`. 
 
+8. Using extracted CDS in `complete_arch_CDS.dat` CAI can be calculated for all the genes, taking into account the fact that assembly accession is the new unique identifier instead of `GenomicID` as in the case of bacterial dataset. `extract_analyse_CAI.py` scripts does the job, saving results to the file `complete_arch_CDS_CAI_DNA.dat`. Two more figure-files are saved: `org_cai_to_arch.pdf`, `org_cai_ribonum_arch.pdf` to asses the average CAI distribution and compare Botzman-Margalit criteria on translationally optimized organisms with ours 25-75 criteria. The two criteria seem to correlate well.
+
+
 TODO:
 
 9. Replicate bacterial downstream analysis with the only difference that it is `assembly_accession` is the unique identifier in the archaea case, rather than the `GenomicID`...
