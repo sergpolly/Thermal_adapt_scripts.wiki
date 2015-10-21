@@ -9,6 +9,11 @@ Bacterial data retrieval & processing is described in details [here](https://git
 
 Archaeal data retrieval & processing is described [here](https://github.com/sergpolly/Thermal_adapt_scripts/wiki/Archea)
 
+
+Codon shuffling bootstrap to be described here:
+
+
+
 TODO: maybe ... Create sepaeate archaeal/bacterial data retrieval predictions and merge data processing together...
 
 Use `pandas.set_option('display.max_columns', 7)` when interactively playing with data in iPython, it'll make print DataFrame with more columns ... 
