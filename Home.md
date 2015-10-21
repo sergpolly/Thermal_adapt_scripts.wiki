@@ -10,7 +10,7 @@ Bacterial data retrieval & processing is described in details [here](https://git
 Archaeal data retrieval & processing is described [here](https://github.com/sergpolly/Thermal_adapt_scripts/wiki/Archea)
 
 
-Codon shuffling bootstrap to be described here:
+Codon shuffling bootstrap to be described [here](https://github.com/sergpolly/Thermal_adapt_scripts/wiki/Codon-shuffling-bootstrap)
 
 
 
