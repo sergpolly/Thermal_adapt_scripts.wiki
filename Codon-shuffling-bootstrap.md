@@ -1,8 +1,6 @@
-Testing our hypothesis (or comparing one with Cherry's) requires some statistical backing
+We are estimating gene expression levels using observed codon bias in a given organism, thus it is important to test our results by shuffling codons just to see if observed effects can be explained by more trivial factors, such as GC content, particular amino acid usage pattern that make some proteins look like highly/low expressed, etc.
 
-BOOTSTRAPS folder contains a couple of scripts that allow us to shuffle codons in the organismal genes.
+We perform codon shuffling (1) that preserves existing codon bias on the genome level, and a simple codon randomization (2) as well. Both methods simply take known proteins from the organism and perform a back-translation, substitute suitable codons for each of the amino acid, but in a randomized fashion. (1) is the codon randomization with the codon weights taken from the pre-existing codon bias, it thus preserves actual codon bias and GC composition. In contrast, (2) method performs completely random codon substitution, assuming equal probabilities for all synonymous codons, this way it alters both the GC composition and existing codon bias.
 
+Both types of analysis are performed with the separate sets of scripts for bacteria and archaea. Scripts are stored in the `BOOTSTRAP` folders, where they are accompanied by the bash scripts for each type of analysis: `Cherry_codon_cherry_test.sh` for the (1) codon reshuffling, and `Equal_Cherry_codon_cherry_test.sh` for the (2) codon randomization. This script pipelines produces a number of plots that are to be compared with the poor produced by the `composition_analysis_Thermo.py` both for archaea and bacteria. In essence this analysis is trying to infer if there is any statistically significant correlations between gene expression level (based on CAI in our case) and some coarse grained measure of thermal stability. We use Konstantin's `IVYWREL` metric applied to groups of proteins with different levels of CAI. Simple Pearson correlation `R20` between average amino acid usage in thermophiles (Topt>50C) and amino acid usage in each of the CAI level group.
 
-
-
- to add statistical power to our analysis on stability trends with CAI
