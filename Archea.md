@@ -19,6 +19,9 @@ NCBI ftp can be entered `ftp anonymous@ftp.ncbi.nih.gov`, then traversed using `
 8. Using extracted CDS in `complete_arch_CDS.dat` CAI can be calculated for all the genes, taking into account the fact that assembly accession is the new unique identifier instead of `GenomicID` as in the case of bacterial dataset. `extract_analyse_CAI.py` scripts does the job, saving results to the file `complete_arch_CDS_CAI_DNA.dat`. Two more figure-files are saved: `org_cai_to_arch.pdf`, `org_cai_ribonum_arch.pdf` to asses the average CAI distribution and compare Botzman-Margalit criteria on translationally optimized organisms with ours 25-75 criteria. The two criteria seem to correlate well.
 
 
+
+this text is written here using RPi 2, just to check if it's possible at all ...
+
 TODO:
 
 9. Replicate bacterial downstream analysis with the only difference that it is `assembly_accession` is the unique identifier in the archaea case, rather than the `GenomicID`...
