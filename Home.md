@@ -13,6 +13,8 @@ Archaeal data retrieval & processing is described [here](https://github.com/serg
 Codon shuffling bootstrap is described [here](https://github.com/sergpolly/Thermal_adapt_scripts/wiki/Codon-shuffling-bootstrap)
 
 
+Plotting for the publication described [here]
+()
 
 TODO: maybe ... Create sepaeate archaeal/bacterial data retrieval predictions and merge data processing together...
 
