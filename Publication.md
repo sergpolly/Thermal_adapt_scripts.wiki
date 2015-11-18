@@ -7,6 +7,7 @@ Figure plotting scripts mostly have self-explanatory file names, but there are s
 test and describe `DONE_SuppFig12.py` and `DONE_SuppFig34.py`
 
 TODO:
+
 1. Average experimental costs for Main Figure 7 are needed ...
 2. Decide particular panels for Supp Fig 1 and 2 ...
 3. Both calculations and plotting for Trans.Optimization bootstrapping to be written... (~ Supp.Fig.5)
