@@ -3,10 +3,11 @@ Figure plotting scripts mostly have self-explanatory file names, but there are s
 
 `extract_thermal_slopes.py` was separated from Figure 2 plotting (previously combined in `OLD_extract_thermal_slopes_Fig2.py`) and simply produces several summary files containing exp_M,exp_T,exp_A,exp_D values for 20 amino acids and different combinations of CDS selection and organismal selection criteria, e.g. `exp_MTAD_all_trop.bact.summary`. `DONE_MainFig2.py` finishes the job by plotting resulted 2X3 panel - `Fig.2`.
 
-`get_values_paper.py` yields all the dataset-related numbers needed for the paper. Should be robust if launched in the existing environment.
+`get_values_paper.py` yields all the dataset-related numbers needed for the paper. Should be robust if launched in the existing environment, as it relies only on the raw "experimental"(dataset) data at specified locations for archaea and bacteria.
 
+`SuppFig34.py` also relies on nothing but raw experimental data (pre-calculated CAI and Optimum Temperatures for entire organism lists). Should be robust, but takes a while to complete, as reading CAI/CDS data is time-consuming. Produces `Supp.Fig.3`(edit partaking organisms right in the code), `Supp.Fig.4`.
 
-test and describe `DONE_SuppFig12.py` and `DONE_SuppFig34.py`
+test and describe `DONE_SuppFig12.py` 
 
 TODO:
 
