@@ -7,6 +7,9 @@ Figure plotting scripts mostly have self-explanatory file names, but there are s
 
 `SuppFig34.py` also relies on nothing but raw experimental data (pre-calculated CAI and Optimum Temperatures for entire organism lists). Should be robust, but takes a while to complete, as reading CAI/CDS data is time-consuming. Produces `Supp.Fig.3`(edit partaking organisms right in the code), `Supp.Fig.4`.
 
+`MainFig7_costs.py` takes a kingdom as an command line argument (arch or bact), and generates simple plots for average metabolic costs by Akashi and average metabolic rates by Krick (Argentina). File names look like this one `exp_MTAD_all_all.arch.summary_Fig7_costs.pdf`. These pictures are further "glued" with `Fig7.arch.pdf` and `Fig7.bact.pdf` to form a `Figure7.pdf` using shell script `DONE_Fig7_combined.sh` (see [ImageMagick](http://www.imagemagick.org/script/index.php)).
+
+
 test and describe `DONE_SuppFig12.py` 
 
 TODO:
