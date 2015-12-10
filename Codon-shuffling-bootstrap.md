@@ -4,6 +4,10 @@ We perform codon shuffling (1) that preserves existing codon bias on the genome 
 
 Both types of analysis are performed with the separate sets of scripts for bacteria and archaea. Scripts are stored in the `BOOTSTRAP` folders, where they are accompanied by the bash scripts for each type of analysis: `Cherry_codon_cherry_test.sh` for the (1) codon reshuffling, and `Equal_Cherry_codon_cherry_test.sh` for the (2) codon randomization. This script pipelines produces a number of plots that are to be compared with the poor produced by the `composition_analysis_Thermo.py` both for archaea and bacteria. In essence this analysis is trying to infer if there is any statistically significant correlations between gene expression level (based on CAI in our case) and some coarse grained measure of thermal stability. We use Konstantin's `IVYWREL` metric applied to groups of proteins with different levels of CAI. Simple Pearson correlation `R20` between average amino acid usage in thermophiles (Topt>50C) and amino acid usage in each of the CAI level group. We are also double checking the original Akashi Gojobori message, that highly expressed proteins are made of "cheap" amino acids.
 
+
+Small update: nearly final plots for the publication are produced using `Cherry_composition_analysis_Thermo_Rnd_PUB_II.py` script in `BOOTSTRAPS` and `ArchNew/BOOTSTRAP` for bacteria and archaea correspondingly. The script does not require any command line input, and produces plots with a pair of quantile trends each (IVYWREL,R20, Akashi, etc.), one being naturally observed trend, while the other is merely a bootstrap with the reshuffled codons.
+
+
 **ATTENTION!** Archaeal Cherry-bootstraps are located in `ArchNew/BOOTSTRAP`, while bacterial are in `/BOOTSTRAP`. It'll stay like this for now.
 
 
