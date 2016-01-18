@@ -14,14 +14,14 @@ test and describe `DONE_SuppFig12.py` - it's working fine as of January 2016, no
 
 
 
-TrOp bootstraps include simple TrOp-organisms assignment bootstraps, i.e. we randomly reassign a subset of organisms as TrOp, and repeat analysis. `TODO_Organism_subset_bootstrap_signifCAIsupport.py` is the closest script. `TODO_Optimal_orgs_bootstrap_proteinsCAIsupport.py` and `TODO_Overall_orgs_bootstrap_proteinsCAIsupport.py` are reshuffling some proteins internally, not sure if it is needed at this point...
-
 
 TODO:
 1. Calculations+plotting for Tr.Op. bootstrapping to be written(~ Supp.Fig.5):
+
 
 Apparently `TODO_extract_thermal_slopes_BOOTSTRAP_PROTEINS.py` is a unified script to perform all bootstrap tests. Look up its `sys.argv`  required command line parameters and launch it accordingly. It generates data, not pictures(!), where data is essentially slopes of thermal adaptation for every amino acid for a given bootstrapped sample.
 
 `TODO_compare_bootstrap_slopes.py` is the script that eats a pair of files with bootstrap results (presumably archaeal and bacterial), some reference value (observed R between thermal slopes of arch and bact) and picture filename. The script is dead simple and it plots histograms for all possible combinations of the provided bootstrap data.
 
+(PROBABLY DEPRECATED) TrOp bootstraps include simple TrOp-organisms assignment bootstraps, i.e. we randomly reassign a subset of organisms as TrOp, and repeat analysis. `TODO_Organism_subset_bootstrap_signifCAIsupport.py` is the closest script. `TODO_Optimal_orgs_bootstrap_proteinsCAIsupport.py` and `TODO_Overall_orgs_bootstrap_proteinsCAIsupport.py` are reshuffling some proteins internally, not sure if it is needed at this point...
 
