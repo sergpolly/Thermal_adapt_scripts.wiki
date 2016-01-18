@@ -10,14 +10,18 @@ Figure plotting scripts mostly have self-explanatory file names, but there are s
 `MainFig7_costs.py` takes a kingdom as an command line argument (arch or bact), and generates simple plots for average metabolic costs by Akashi and average metabolic rates by Krick (Argentina). File names look like this one `exp_MTAD_all_all.arch.summary_Fig7_costs.pdf`. These pictures are further "glued" with `Fig7.arch.pdf` and `Fig7.bact.pdf` to form a `Figure7.pdf` using shell script `DONE_Fig7_combined.sh` (see [ImageMagick](http://www.imagemagick.org/script/index.php)).
 
 
-test and describe `DONE_SuppFig12.py` 
+test and describe `DONE_SuppFig12.py` - it's working fine as of January 2016, no command line arguments required.
 
-TrOp bootstraps include simple TrOp-organisms assignment bootstraps, i.e. we randomly reassign a subset of organisms as TrOp, and repeat analysis. `TODO_Organism_subset_bootstrap_signifCAIsupport.py` is the closest script.
 
-`TODO_Optimal_orgs_bootstrap_proteinsCAIsupport.py` and `TODO_Overall_orgs_bootstrap_proteinsCAIsupport.py` are reshuffling some proteins internally, not sure if it is needed at this point...
+
+TrOp bootstraps include simple TrOp-organisms assignment bootstraps, i.e. we randomly reassign a subset of organisms as TrOp, and repeat analysis. `TODO_Organism_subset_bootstrap_signifCAIsupport.py` is the closest script. `TODO_Optimal_orgs_bootstrap_proteinsCAIsupport.py` and `TODO_Overall_orgs_bootstrap_proteinsCAIsupport.py` are reshuffling some proteins internally, not sure if it is needed at this point...
 
 
 TODO:
+1. Calculations+plotting for Tr.Op. bootstrapping to be written(~ Supp.Fig.5):
 
-0. Decide particular panels for Supp Fig 1 and 2 ...
-1. Calculations+plotting for Tr.Op. bootstrapping to be written(~ Supp.Fig.5)...
+Apparently `TODO_extract_thermal_slopes_BOOTSTRAP_PROTEINS.py` is a unified script to perform all bootstrap tests. Look up its `sys.argv`  required command line parameters and launch it accordingly. It generates data, not pictures(!), where data is essentially slopes of thermal adaptation for every amino acid for a given bootstrapped sample.
+
+`TODO_compare_bootstrap_slopes.py` is the script that eats a pair of files with bootstrap results (presumably archaeal and bacterial), some reference value (observed R between thermal slopes of arch and bact) and picture filename. The script is dead simple and it plots histograms for all possible combinations of the provided bootstrap data.
+
+
